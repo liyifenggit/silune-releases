@@ -1,0 +1,12 @@
+{
+  "versionCode": 1,
+  "versionName": "1.0.0",
+  "apkUrls": [
+    "https://liyifeng.synology.me:5443/silune/silune-1.0.0.apk",
+    "https://github.com/liyifenggit/silune-releases/releases/download/v1.0.0/silune-1.0.0.apk"
+  ],
+  "sha256": "2245356e177395ea8443d45cb31abfdad5b524d94ef6f70c4c5c6c34f4e4c851",
+  "size": 35439973,
+  "notes": "- Silune 音乐 Android 1.0.0 正式发布（Phone / Pad / TV / Android Auto）\n- 支持本地 / SAF / CUE 分轨、WebDAV、Navidrome、AList 网盘、QuickJS 音源插件\n- 支持 10 段 EQ 音效、LRC 歌词与翻译、15 天试用与卡密兑换",
+  "minSupportedVersionCode": 0
+}
