@@ -1,12 +1,12 @@
 {
-  "versionCode": 2,
-  "versionName": "1.0.1",
+  "versionCode": 3,
+  "versionName": "1.0.2",
   "apkUrls": [
-    "https://liyifeng.synology.me:5443/silune/silune-1.0.1.apk",
-    "https://github.com/liyifenggit/silune-releases/releases/download/v1.0.1/silune-1.0.1.apk"
+    "https://liyifeng.synology.me:5443/silune/silune-1.0.2.apk",
+    "https://github.com/liyifenggit/silune-releases/releases/download/v1.0.2/silune-1.0.2.apk"
   ],
-  "sha256": "aec04f6d563f04d4f494329b8dee04abd3aaa285ff5fbc73997fccb3f3f0937b",
-  "size": 35903237,
-  "notes": "- 全界面 5 语言本地化（中/英/日/韩/法 665 词条）与开发文案清理\n- 播放页对齐：专辑主色模糊背景、加入歌单、分享、倍速与变调、评论数角标与动态频谱\n- 歌单四宫格拼接封面、视差吸顶头部与整单离线下载；新增网易云批量元数据自动识别\n- 新增清理缓存、SAF 目录管理、离线 Wi-Fi 策略、不感兴趣屏蔽与 15 天试用过期门禁",
+  "sha256": "e03ee3cb75550360e0457c227e94f4fa9c7028ea49a77a021e5caacd7a369abb",
+  "size": 35903241,
+  "notes": "- 修复打开 JS 音源管理等弹窗时因多语言 Context 覆盖导致缺少 ActivityResultRegistryOwner 的崩溃\n- 同步修复子页面 BackHandler 返回分发与播放页系统分享兼容性",
   "minSupportedVersionCode": 0
 }
