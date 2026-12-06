@@ -1,12 +1,12 @@
 {
-  "versionCode": 4,
-  "versionName": "1.0.3",
+  "versionCode": 5,
+  "versionName": "1.0.4",
   "apkUrls": [
-    "https://liyifeng.synology.me:5443/silune/silune-1.0.3.apk",
-    "https://github.com/liyifenggit/silune-releases/releases/download/v1.0.3/silune-1.0.3.apk"
+    "https://liyifeng.synology.me:5443/silune/silune-1.0.4.apk",
+    "https://github.com/liyifenggit/silune-releases/releases/download/v1.0.4/silune-1.0.4.apk"
   ],
-  "sha256": "0e5eebd0e9a8efa08f6db9d28cf813998692c452ae2f055095db71dfcc83189e",
-  "size": 35919669,
-  "notes": "- 修复点击播放时因缺少 WAKE_LOCK 权限导致的 ExoPlayer 闪退\n- 对齐 iOS 音源导入与运行时校验：完整支持混淆类 LX Music 音源脚本（如独家音源 v8）\n- 补全 lx.currentScriptInfo.rawScript 注入、HTTP/HTTPS 请求与自动 JSON 解析",
+  "sha256": "81da43cf8fcda8a161cbcf890c33527ffc7e02432b87c4f4384452314919ba75",
+  "size": 35993333,
+  "notes": "- 补齐 QuickJS LX Music 桥接（lx.status/crypto/buffer/URL/setInterval 等）并修复混淆音源（如独家音源 v8）加载报错，新增 LX 音源搜索自动回退\n- 修复 WebDAV 进入服务器默认空目录问题，支持根目录直进、多监控文件夹管理与递归扫描入库\n- 新增对齐 iOS 的 4 级自动抓封面管线（磁盘缓存 / 内嵌封面 / 远程封面 / 网易云·QQ·iTunes 级联搜索）\n- 修复播放页下载 WebDAV / AList 歌曲失败问题并兼容弱 ETag 分块校验\n- 对齐 iOS 竖屏播放页 UI（72% 大封面黑胶与磨砂唱臂、居中胶囊进度滑块、音效按钮开关态、渐变歌词胶囊、底部 4 项功能栏）及音效页细滑块",
   "minSupportedVersionCode": 0
 }
