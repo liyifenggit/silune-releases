@@ -1,12 +1,12 @@
 {
-  "versionCode": 5,
-  "versionName": "1.0.4",
+  "versionCode": 6,
+  "versionName": "1.0.5",
   "apkUrls": [
-    "https://liyifeng.synology.me:5443/silune/silune-1.0.4.apk",
-    "https://github.com/liyifenggit/silune-releases/releases/download/v1.0.4/silune-1.0.4.apk"
+    "https://liyifeng.synology.me:5443/silune/silune-1.0.5.apk",
+    "https://github.com/liyifenggit/silune-releases/releases/download/v1.0.5/silune-1.0.5.apk"
   ],
-  "sha256": "81da43cf8fcda8a161cbcf890c33527ffc7e02432b87c4f4384452314919ba75",
-  "size": 35993333,
-  "notes": "- 补齐 QuickJS LX Music 桥接（lx.status/crypto/buffer/URL/setInterval 等）并修复混淆音源（如独家音源 v8）加载报错，新增 LX 音源搜索自动回退\n- 修复 WebDAV 进入服务器默认空目录问题，支持根目录直进、多监控文件夹管理与递归扫描入库\n- 新增对齐 iOS 的 4 级自动抓封面管线（磁盘缓存 / 内嵌封面 / 远程封面 / 网易云·QQ·iTunes 级联搜索）\n- 修复播放页下载 WebDAV / AList 歌曲失败问题并兼容弱 ETag 分块校验\n- 对齐 iOS 竖屏播放页 UI（72% 大封面黑胶与磨砂唱臂、居中胶囊进度滑块、音效按钮开关态、渐变歌词胶囊、底部 4 项功能栏）及音效页细滑块",
+  "sha256": "287fe9446250c8f37d4ead0ea4565d4dfd88b135587550a6c2820371753ba63d",
+  "size": 36043441,
+  "notes": "- 新增播放器错误恢复机制：在线曲目直链失效自动刷新重试，异常曲目弹提示并自动跳下一首（防死循环）\n- 在线搜索支持分页「加载更多」，并新增跨音源同曲去重与备用源自动回退\n- 媒体库与为你推荐列表支持限流懒加载自动抓封面（3 并发 + 30 分钟冷却）\n- 设置页新增在线首选音质选择（128k / 320k / FLAC / Hi-Res），竖屏播放页新增格式/音质角标\n- 全面补齐 5 语言状态横幅本地化、全屏二级页返回手势拦截，以及列表稳定 key 与播放进度重组性能优化",
   "minSupportedVersionCode": 0
 }
