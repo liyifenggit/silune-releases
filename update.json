@@ -1,12 +1,12 @@
 {
-  "versionCode": 6,
-  "versionName": "1.0.5",
+  "versionCode": 7,
+  "versionName": "1.0.6",
   "apkUrls": [
-    "https://liyifeng.synology.me:5443/silune/silune-1.0.5.apk",
-    "https://github.com/liyifenggit/silune-releases/releases/download/v1.0.5/silune-1.0.5.apk"
+    "https://liyifeng.synology.me:5443/silune/silune-1.0.6.apk",
+    "https://github.com/liyifenggit/silune-releases/releases/download/v1.0.6/silune-1.0.6.apk"
   ],
-  "sha256": "287fe9446250c8f37d4ead0ea4565d4dfd88b135587550a6c2820371753ba63d",
+  "sha256": "6cd0bb2277b6fac3d60b7fb56f9d33095869db87a31c95bca44827c3863fb177",
   "size": 36043441,
-  "notes": "- 新增播放器错误恢复机制：在线曲目直链失效自动刷新重试，异常曲目弹提示并自动跳下一首（防死循环）\n- 在线搜索支持分页「加载更多」，并新增跨音源同曲去重与备用源自动回退\n- 媒体库与为你推荐列表支持限流懒加载自动抓封面（3 并发 + 30 分钟冷却）\n- 设置页新增在线首选音质选择（128k / 320k / FLAC / Hi-Res），竖屏播放页新增格式/音质角标\n- 全面补齐 5 语言状态横幅本地化、全屏二级页返回手势拦截，以及列表稳定 key 与播放进度重组性能优化",
+  "notes": "- 修复非局域网（4G/5G/外网）下无法注册、登录与兑换会员卡密的问题：授权服务地址已切换为公网 DDNS",
   "minSupportedVersionCode": 0
 }
