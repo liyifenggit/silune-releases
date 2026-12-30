@@ -1,12 +1,12 @@
 {
-  "versionCode": 7,
-  "versionName": "1.0.6",
+  "versionCode": 8,
+  "versionName": "1.0.7",
   "apkUrls": [
-    "https://liyifeng.synology.me:5443/silune/silune-1.0.6.apk",
-    "https://github.com/liyifenggit/silune-releases/releases/download/v1.0.6/silune-1.0.6.apk"
+    "https://liyifeng.synology.me:5443/silune/silune-1.0.7.apk",
+    "https://github.com/liyifenggit/silune-releases/releases/download/v1.0.7/silune-1.0.7.apk"
   ],
-  "sha256": "6cd0bb2277b6fac3d60b7fb56f9d33095869db87a31c95bca44827c3863fb177",
-  "size": 36043441,
-  "notes": "- 修复非局域网（4G/5G/外网）下无法注册、登录与兑换会员卡密的问题：授权服务地址已切换为公网 DDNS",
+  "sha256": "e56cb0d2243df9f5c10f85954aa8636816ba642dc4632bde3c11d34cedf42891",
+  "size": 36129557,
+  "notes": "- 完整对齐 iOS「新歌」全链路：全曲库 7 天保留窗口 + 30 首兜底 + 启动/回前台/定时自动扫描 + 为你推荐下拉刷新与横向大封面卡片 + 独立新歌管理页（播放全部/随机/标为已读）\n- 新增 WebDAV 一键更新播放链接（修改服务器地址/端口/凭据后自动与手动批量迁移，不丢收藏和歌单）\n- 设置页新增「显示音乐评论」开关与「检查网易云登录状态」Cookie 有效性验证\n- 媒体库「艺术家」列表与详情页支持自动抓取并本地缓存歌手真实头像（SHA-256 去重 + 限流冷却）\n- 歌单详情页选歌器升级支持实时搜索与全选/清空，播放页支持一键上传歌曲到 WebDAV /recommend 目录",
   "minSupportedVersionCode": 0
 }
